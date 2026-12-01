@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-app="${1:-../Page Foundry.app}"
+app="${1:-../FolioMolt.app}"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 swiftc -swift-version 5 -parse-as-library -O -target arm64-apple-macos14.0 Granite.swift -o "$app/Contents/MacOS/Granite"
 cp -X Granite.icns engine.py setup_engine.py requirements.txt "$app/Contents/Resources/"

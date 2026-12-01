@@ -1,6 +1,6 @@
 # Third-party notices
 
-Page Foundry is an independent macOS frontend for IBM Granite Docling. It is not affiliated with or endorsed by IBM, the Docling project, Apple, or Hugging Face. Product names identify the technology used.
+FolioMolt is an independent macOS frontend for IBM Granite Docling. It is not affiliated with or endorsed by IBM, the Docling project, Apple, or Hugging Face. Product names identify the technology used.
 
 ## Model
 
@@ -8,7 +8,7 @@ IBM Granite Docling V2 2B MLX, 8-bit. Publisher and upstream source [IBM Granite
 
 ## Downloaded engine packages
 
-The installer contains Page Foundry and these documents. First-run setup downloads packages from PyPI into a user-owned Python environment, where installed distributions carry their own metadata and license files. The copies here document the direct dependencies verified on the development Mac.
+The installer contains FolioMolt and these documents. First-run setup downloads packages from PyPI into a user-owned Python environment, where installed distributions carry their own metadata and license files. The copies here document the direct dependencies verified on the development Mac.
 
 | Package | Tested version | License |
 | --- | --- | --- |
@@ -20,4 +20,4 @@ The installer contains Page Foundry and these documents. First-run setup downloa
 | markdown-it-py | 4.3.0 | MIT |
 | huggingface-hub | 2.5.0 | Apache-2.0 |
 
-Python is installed separately from Python.org or Homebrew. The Python.org distribution includes the [Python Software Foundation license and bundled terms](https://docs.python.org/3.14/license.html). Transitive packages may change when resolved on the recipient’s Mac. For any future release that bundles or mirrors Python, model files, or dependency wheels, inventory the actual files, preserve upstream copyright and license notices, include any applicable NOTICE files and required bundled-library terms, and mark any changed upstream files as required. Apache 2.0 section 6 does not grant general trademark rights. These notices do not set the license for the Page Foundry frontend.
+Python is installed separately from Python.org or Homebrew. The Python.org distribution includes the [Python Software Foundation license and bundled terms](https://docs.python.org/3.14/license.html). Transitive packages may change when resolved on the recipient’s Mac. For any future release that bundles or mirrors Python, model files, or dependency wheels, inventory the actual files, preserve upstream copyright and license notices, include any applicable NOTICE files and required bundled-library terms, and mark any changed upstream files as required. Apache 2.0 section 6 does not grant general trademark rights. These notices do not set the license for the FolioMolt frontend.

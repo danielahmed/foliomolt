@@ -3,9 +3,9 @@
 <plist version="1.0"><dict>
 <key>CFBundleIconFile</key><string>Granite.icns</string>
 <key>CFBundleExecutable</key><string>Granite</string>
-<key>CFBundleIdentifier</key><string>local.pagefoundry.app</string>
-<key>CFBundleName</key><string>Page Foundry</string>
-<key>CFBundleDisplayName</key><string>Page Foundry</string>
+<key>CFBundleIdentifier</key><string>local.foliomolt.app</string>
+<key>CFBundleName</key><string>FolioMolt</string>
+<key>CFBundleDisplayName</key><string>FolioMolt</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleVersion</key><string>1</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>

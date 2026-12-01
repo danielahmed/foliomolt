@@ -1,10 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-destination="${1:-../Page Foundry.pkg}"
+destination="${1:-../FolioMolt.pkg}"
 scratch="$(mktemp -d)"
 trap 'rm -rf "$scratch"' EXIT
-app="$scratch/Page Foundry.app"
+app="$scratch/FolioMolt.app"
 bash build.sh "$app"
 flags=()
 if [[ -n "${INSTALLER_IDENTITY:-}" ]]; then

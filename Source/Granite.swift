@@ -3,7 +3,7 @@ import SwiftUI
 import UniformTypeIdentifiers
 import WebKit
 
-private let defaultRoot = URL.applicationSupportDirectory.appendingPathComponent("PageFoundry")
+private let defaultRoot = URL.applicationSupportDirectory.appendingPathComponent("FolioMolt")
 private let accent = Color(red: 0.20, green: 0.38, blue: 0.91)
 
 struct EngineEvent: Decodable {
@@ -89,9 +89,9 @@ struct EngineEvent: Decodable {
             panel.canChooseDirectories = true
             panel.canCreateDirectories = true
             panel.prompt = "Use This Folder"
-            panel.message = "Page Foundry will create a PageFoundry folder here for the model and dependencies."
+            panel.message = "FolioMolt will create a FolioMolt folder here for the model and dependencies."
             guard panel.runModal() == .OK, let parent = panel.url else { return }
-            destination = parent.appendingPathComponent("PageFoundry")
+            destination = parent.appendingPathComponent("FolioMolt")
         }
         let consent = NSAlert()
         consent.messageText = "Download the local engine?"
@@ -322,7 +322,7 @@ struct WorkspaceView: View {
                     .frame(width: 48, height: 48)
                     .background(accent.gradient, in: RoundedRectangle(cornerRadius: 13))
                 VStack(alignment: .leading, spacing: 3) {
-                    Text("Page Foundry").font(.system(size: 23, weight: .semibold))
+                    Text("FolioMolt").font(.system(size: 23, weight: .semibold))
                     Text("Document to Markdown with Granite").foregroundStyle(.secondary)
                 }
                 Spacer()
@@ -387,7 +387,7 @@ struct WorkspaceView: View {
             Toggle("Add page separators", isOn: $job.pageBreaks).disabled(job.busy)
                 .help("Insert a horizontal rule between pages in the exported Markdown.")
             if job.installing {
-                Text("Keep Page Foundry open while setup runs.").font(.caption).foregroundStyle(.secondary)
+                Text("Keep FolioMolt open while setup runs.").font(.caption).foregroundStyle(.secondary)
             } else if job.busy {
                 Button("Cancel") { job.cancel() }
                     .keyboardShortcut(.cancelAction)
@@ -463,7 +463,7 @@ struct WorkspaceView: View {
     @StateObject private var job = Conversion()
 
     var body: some Scene {
-        Window("Page Foundry", id: "workspace") {
+        Window("FolioMolt", id: "workspace") {
             WorkspaceView(job: job)
         }
         .defaultSize(width: 930, height: 620)
